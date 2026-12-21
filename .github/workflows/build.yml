@@ -36,6 +36,7 @@ jobs:
 
       - name: Show what was built
         working-directory: rust
+        shell: bash
         run: ls -la target/release
 
       - name: Upload the binary
