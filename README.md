@@ -3,7 +3,7 @@
 A small always-on-top Telegram panel for macOS. One keystroke and your chats are in the corner of the screen, floating above whatever you are doing. The same keystroke and they are gone.
 
 <p align="center">
-  <img src="preview.png" alt="The paper and violet frame with a Telegram chat inside" width="460">
+  <img src="docs/repo_hero.png" alt="The TelegramFloat panel floating over a dark desktop" width="820">
 </p>
 
 TelegramFloat is an unofficial wrapper around Telegram Web. It is not made by Telegram, not endorsed by Telegram, and has no connection to them. It is about 340 lines of Swift that load `https://web.telegram.org/k/` in a `WKWebView` and put a frame of their own around it.
@@ -88,6 +88,10 @@ Two-step verification, if you have it turned on, asks for your password here exa
 | Cmd-V | Paste text or an image into the message box |
 | Cmd-C, Cmd-X, Cmd-A, Cmd-Z | The usual editing keys, once the page has focus |
 | Cmd-Q | Quit |
+
+<p align="center">
+  <img src="docs/repo_menubar.png" alt="The menu bar icon with its dropdown open next to the panel" width="620">
+</p>
 
 The menu bar icon holds Show or hide, Reload and Quit. Quit is the real exit; Esc only hides.
 
@@ -179,7 +183,8 @@ Bug reports and patches are welcome through issues and pull requests.
 | --- | --- |
 | `TelegramFloat.swift` | The whole app: window, frame, menu, hotkey, file picker, unread pulse |
 | `build.sh` | Builds and signs `TelegramFloat.app` from the source |
-| `preview.png` | The frame design, used at the top of this page |
+| `docs/repo_hero.png` | The panel floating over a desktop, used at the top of this page |
+| `docs/repo_menubar.png` | The menu bar icon and its menu |
 | `LICENSE` | MIT |
 
 ## Version
