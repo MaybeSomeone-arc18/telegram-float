@@ -1,2 +1,3 @@
 TelegramFloat.app/
 .DS_Store
+rust/target/
